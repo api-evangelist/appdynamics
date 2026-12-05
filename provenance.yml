@@ -221,6 +221,18 @@ artifacts:
   collections/appdynamics-transaction-detection-export-import-api.postman_collection.json:
     method: derived
     evidence: openapi/appdynamics-transaction-detection-export-import-api
+  conformance/appdynamics-conformance.yml:
+    method: derived
+    evidence: declared in the artifact
+  conventions/appdynamics-conventions.yml:
+    method: searched
+    evidence: declared in the artifact
+  data-model/appdynamics-data-model.yml:
+    method: derived
+    evidence: declared in the artifact
+  errors/appdynamics-problem-types.yml:
+    method: derived
+    evidence: declared in the artifact
   examples/appdynamics-analytics-event-example.json:
     method: unknown
     evidence: no authorship recorded
@@ -251,6 +263,12 @@ artifacts:
   heartbeat/2026-11-20.yml:
     method: unknown
     evidence: no authorship recorded
+  heartbeat/2026-11-27.yml:
+    method: unknown
+    evidence: no authorship recorded
+  hosts/appdynamics-hosts.yml:
+    method: derived
+    evidence: declared in the artifact
   integrations/_index.yml:
     method: generated
     evidence: carries an API Evangelist house phrase
@@ -258,6 +276,9 @@ artifacts:
     method: searched
     evidence: declared in the artifact
   json-ld/appdynamics-context.jsonld:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/appdynamics-access-token-response-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/appdynamics-accesstokenresponse-schema.json:
@@ -278,7 +299,16 @@ artifacts:
   json-schema/appdynamics-backend-schema.json:
     method: unknown
     evidence: no authorship recorded
+  json-schema/appdynamics-business-transaction-schema.json:
+    method: unknown
+    evidence: no authorship recorded
   json-schema/appdynamics-businesstransaction-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/appdynamics-cloud-connection-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/appdynamics-cloud-health-rule-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/appdynamics-cloudconnection-schema.json:
@@ -287,7 +317,13 @@ artifacts:
   json-schema/appdynamics-cloudhealthrule-schema.json:
     method: unknown
     evidence: no authorship recorded
+  json-schema/appdynamics-connection-configuration-schema.json:
+    method: unknown
+    evidence: no authorship recorded
   json-schema/appdynamics-connectionconfiguration-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/appdynamics-custom-metric-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/appdynamics-custommetric-schema.json:
@@ -299,6 +335,9 @@ artifacts:
   json-schema/appdynamics-databasecollector-schema.json:
     method: unknown
     evidence: no authorship recorded
+  json-schema/appdynamics-event-schema-schema.json:
+    method: unknown
+    evidence: no authorship recorded
   json-schema/appdynamics-eventschema-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -306,6 +345,12 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/appdynamics-healthrule-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/appdynamics-metric-data-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/appdynamics-metric-folder-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/appdynamics-metricdata-schema.json:
@@ -323,7 +368,13 @@ artifacts:
   json-schema/appdynamics-policy-schema.json:
     method: unknown
     evidence: no authorship recorded
+  json-schema/appdynamics-query-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
   json-schema/appdynamics-queryresult-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/appdynamics-request-snapshot-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/appdynamics-requestsnapshot-schema.json:
@@ -350,7 +401,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-13T214628.yml:
+  kin/checks-2026-11-28T064118.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -425,6 +476,18 @@ artifacts:
   kin/score-2026-11-13T214628.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-21T055149.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-28T064118.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  lifecycle/appdynamics-lifecycle.yml:
+    method: searched
+    evidence: declared in the artifact
+  mcp/appdynamics-mcp.yml:
+    method: derived
+    evidence: declared in the artifact
   openapi/_original/appdynamics-alert-and-respond-api-openapi.yml:
     method: harvested
     evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
@@ -536,6 +599,87 @@ artifacts:
   openapi/appdynamics-transaction-detection-export-import-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  overlays/appdynamics-actions-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/appdynamics-actions-export-import-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/appdynamics-applications-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/appdynamics-backends-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/appdynamics-business-transactions-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/appdynamics-configurations-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/appdynamics-connections-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/appdynamics-custom-dashboards-export-import-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/appdynamics-custom-metrics-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/appdynamics-database-collectors-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/appdynamics-events-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/appdynamics-health-rules-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/appdynamics-health-rules-export-import-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/appdynamics-metrics-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/appdynamics-nodes-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/appdynamics-oauth-tokens-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/appdynamics-policies-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/appdynamics-queries-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/appdynamics-query-service-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/appdynamics-reference-data-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/appdynamics-schemas-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/appdynamics-server-status-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/appdynamics-snapshots-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/appdynamics-tiers-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/appdynamics-transaction-detection-export-import-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  packages/appdynamics-packages.yml:
+    method: searched
+    evidence: declared in the artifact
+  patterns/appdynamics-patterns.yml:
+    method: derived
+    evidence: declared in the artifact
   plans/appdynamics-plans-pricing.yml:
     method: generated
     evidence: declared in the artifact
@@ -545,9 +689,27 @@ artifacts:
   rules/appdynamics-jsonschema-spectral-rules.yml:
     method: generated
     evidence: declared in the artifact
+  rules/appdynamics-rules.yml:
+    method: generated
+    evidence: declared in the artifact
   security/appdynamics-domain-security.yml:
     method: unknown
     evidence: no authorship recorded
+  vendors/appdynamics-vendors.yml:
+    method: unknown
+    evidence: no authorship recorded
   vocabulary/appdynamics-vocabulary.yml:
+    method: generated
+    evidence: declared in the artifact
+  well-known/appdynamics-agent-docs.yml:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/appdynamics-help-oauth-protected-resource.json:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/appdynamics-well-known.yml:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/appdynamics-www-cisco-com-security.txt:
     method: unknown
     evidence: no authorship recorded
