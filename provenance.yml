@@ -269,6 +269,9 @@ artifacts:
   heartbeat/2026-12-04.yml:
     method: unknown
     evidence: no authorship recorded
+  heartbeat/2026-12-18.yml:
+    method: unknown
+    evidence: no authorship recorded
   hosts/appdynamics-hosts.yml:
     method: derived
     evidence: declared in the artifact
@@ -282,8 +285,8 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/appdynamics-access-token-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/appdynamics-accesstokenresponse-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -303,17 +306,17 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/appdynamics-business-transaction-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/appdynamics-businesstransaction-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/appdynamics-cloud-connection-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/appdynamics-cloud-health-rule-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/appdynamics-cloudconnection-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -321,14 +324,14 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/appdynamics-connection-configuration-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/appdynamics-connectionconfiguration-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/appdynamics-custom-metric-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/appdynamics-custommetric-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -339,8 +342,8 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/appdynamics-event-schema-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/appdynamics-eventschema-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -351,11 +354,11 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/appdynamics-metric-data-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/appdynamics-metric-folder-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/appdynamics-metricdata-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -372,14 +375,14 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/appdynamics-query-result-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/appdynamics-queryresult-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/appdynamics-request-snapshot-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/appdynamics-requestsnapshot-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -405,6 +408,9 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/checks-2026-12-05T031613.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/checks-2026-12-12T092833.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -471,6 +477,9 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-12-05T031613.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-12-12T092833.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   lifecycle/appdynamics-lifecycle.yml:
